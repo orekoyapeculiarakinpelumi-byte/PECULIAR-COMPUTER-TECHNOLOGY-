@@ -1,0 +1,165 @@
+index.html
+style.css
+images folder
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="description" content="PECULIAR COMPUTER TECHNOLOGY sells quality laptops, online tools, and offers tech services in Nigeria. Affordable and reliable.">
+<meta name="keywords" content="Laptop sales Nigeria, Online tools Nigeria, HP 840 G5, Computer technology Nigeria">
+<meta name="author" content="PECULIAR COMPUTER TECHNOLOGY">
+    <img src="images/logo.png" alt="Peculiar Logo" width="120">
+    <meta charset="UTF-8">
+    <title>PECULIAR COMPUTER TECHNOLOGY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<link rel="icon" href="images/logo.png"><section id="reviews">
+    <h2>What Our Customers Say</h2>
+    <div class="card-container">
+        <div class="card">
+            <p>"Very reliable and affordable laptops!"</p>
+            <strong>- David O.</strong>
+        </div>
+        <div class="card">
+            <p>"Best place to buy online tools."</p>
+            <strong>- Sarah K.</strong>
+        </div>
+    </div>
+</section>
+<a href="https://wa.me/2348111322281" class="whatsapp-float" target="_blank">
+    💬
+    
+    <script>
+const text = "We Sell Quality Laptops & Online Tools";
+let index = 0;
+function typeEffect() {
+    if (index < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 50);
+    }
+}
+window.onload = typeEffect;
+</script>
+</a>
+<body>
+
+<script>
+let total = 0;
+
+function addToCart(product, price) {
+    const cartItems = document.getElementById("cart-items");
+    const li = document.createElement("li");
+    li.textContent = product + " - ₦" + price;
+    cartItems.appendChild(li);
+
+    total += price;
+    document.getElementById("total").textContent = total;
+}
+</script>
+<header>
+    <h1>PECULIAR COMPUTER TECHNOLOGY</h1>
+    <p>Your Trusted Tech Plug 🔥</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>We sell quality laptops and offer professional tech services at affordable prices.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Laptop Sales</li>
+        <li>Software Installation</li>
+        <li>Graphic Design</li>
+        <li>Website Development</li>
+    </ul>
+</section>
+
+<section id="products">
+    <h2>Featured Products</h2>
+    <p>HP 840 G5 - 8GB RAM, 500GB SSD</p>
+    <p>Core i5 / Core i7 Available</p>
+</section>
+
+<section id="products">
+    <h2>Featured Products</h2>
+    <div class="card-container">
+
+        <div class="card">
+            <h3>HP 840 G5</h3>
+            <p>8GB RAM | 500GB SSD</p>
+            <p>₦250,000</p>
+            <button onclick="addToCart('HP 840 G5', 250000)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <h3>HP x360</h3>
+            <p>8GB RAM | 512GB SSD</p>
+            <p>₦320,000</p>
+            <button onclick="addToCart('HP x360', 320000)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: ₦<span id="total">0</span></h3>
+</section>
+
+<section id="gallery">
+    <h2>Our Gallery</h2>
+    <div class="gallery">
+        <img src="images/laptop1.jpg" alt="Laptop">
+        <img src="images/laptop2.jpg" alt="Laptop">
+        <img src="images/laptop3.jpg" alt="Laptop">
+    </div>
+</section>
+<section id="reviews">
+    <h2>What Our Customers Say</h2>
+    <div class="card-container">
+        <div class="card">
+            <p>"Very reliable and affordable laptops!"</p>
+            <strong>- David O.</strong>
+        </div>
+        <div class="card">
+            <p>"Best place to buy online tools."</p>
+            <strong>- Sarah K.</strong>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required><br><br>
+        <input type="email" name="email" placeholder="Your Email" required><br><br>
+        <textarea name="message" placeholder="Your Message" required></textarea><br><br>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>WhatsApp: 08111322281</p>
+    <p>Call: 09157526196</p>
+</section>
+
+<h2><span id="typing"></span></h2>
+
+
+<footer>
+    <p>© 2026 PECULIAR COMPUTER TECHNOLOGY. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
